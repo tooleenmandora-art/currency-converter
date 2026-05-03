@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Currency Converter</h1>
+
+<p class="subtitle">
+  Convert currencies quickly using live exchange rates
+</p>
+    <div class="cards-wrapper">
+      <!-- LEFT CARD (INPUT) -->
+      <div class="card input-card">
+
+  <h2>Enter Details</h2>
+
+  <div class="input-box">
+    <label>Amount</label>
+    <input type="number" id="amount" placeholder="Enter amount" />
+  </div>
+
+  <div class="input-box">
+    <label>From Currency</label>
+    <select id="fromCurrency">
+
+      <option value="USD">USD - US Dollar</option>
+<option value="SAR">SAR - Saudi Riyal</option>
+<option value="EUR">EUR - Euro</option>
+<option value="GBP">GBP - British Pound</option>
+<option value="AED">AED - UAE Dirham</option>
+    </select>
+  </div>
+
+  <div class="input-box">
+    <label>To Currency</label>
+    <select id="toCurrency">
+
+      <option value="USD">USD - US Dollar</option>
+<option value="SAR">SAR - Saudi Riyal</option>
+<option value="EUR">EUR - Euro</option>
+<option value="GBP">GBP - British Pound</option>
+<option value="AED">AED - UAE Dirham</option>
+    </select>
+  </div>
+  <div class="buttons">
+
+    <button id="convertBtn">Convert</button>
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <div id="message"></div>
+
+</div>
+
+
+      <!-- RIGHT CARD (RESULT) -->
+      <div class="card result-card">
+
+        <h2>Conversion Result</h2>
+
+        <div id="result">
+          Enter an amount and choose currencies to see the result.
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+<footer>
+  <p>Currency Converter Web App | Assignment 2</p>
+</footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
