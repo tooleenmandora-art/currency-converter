@@ -33,17 +33,20 @@ https://tooleenmandora-art.github.io/currency-converter/
 
 ---
 
-## 📸 Screenshots
 
-### Before Conversion
-![Before](images/before.png)
 
-### After Conversion
-![After](images/after.png)
+## 🎯 Purpose
 
-### Error Handling
-![Error](images/error.png)
+This project was developed as part of the **CCSW321 – Web Development** course to demonstrate:
+
+- API integration
+- AJAX communication
+- DOM manipulation
+- Event handling
+- Responsive UI design
 
 ---
 
-## 📂 Project Structure
+## 👩‍💻 Author
+
+Toleena Mandourah
